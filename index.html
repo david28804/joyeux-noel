@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joyeux Noël mon amour</title>
+<meta name="claude:search" content="Une carte de Noël interactive à ouvrir. On touche la carte rouge, elle s'ouvre et une longue lettre d'amour apparaît. Nuit enneigée, sapin doré, cachet en forme de cœur. Carte de vœux, lettre d'amour.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--night:#3b0713;--red:#b3122e;--deep:#8c0c22;--gold:#f3cf82;--paper:#fffaf3;--ink:#40141c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(circle at 50% 35%,#7a1027,var(--night) 75%) fixed var(--night);color:var(--paper);font:17px/1.7 Lora,Georgia,serif;overflow-x:clip}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#snow{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,105vh)}}
+main{position:relative;min-height:100%;display:grid;place-items:center;padding:28px 16px}
+#scene{display:grid;justify-items:center;gap:22px;perspective:1400px}
+#card{position:relative;width:min(80vw,330px);aspect-ratio:5/7;padding:0;border:0;background:var(--paper);border-radius:10px;box-shadow:0 26px 50px #0008}
+#cover{position:absolute;inset:0;border-radius:10px;overflow:hidden;background:var(--red);transform-origin:left;transition:transform 1s ease-in;backface-visibility:hidden}
+#cover svg{display:block;width:100%;height:100%}
+.open #cover{transform:rotateY(-105deg)}
+</style>
+<div id="snow" aria-hidden="true"></div>
+<main>
+<div id="scene">
+<button id="card" aria-label="Joyeux Noël Mi Estrella. Clique ici mon cœur"><span id="cover">
+<svg viewBox="0 0 300 420" aria-hidden="true">
+<rect x="12" y="12" width="276" height="396" rx="6" fill="none" stroke="#f3cf82" stroke-width="1.5"/>
+<g text-anchor="middle" font-family="Great Vibes,cursive" fill="#fff6e6"><text x="150" y="68" font-size="42">Joyeux Noël <tspan font-size="24">❤️</tspan></text><text x="150" y="116" font-size="38">Mi Estrella<tspan font-size="22">🎄✨❤️</tspan></text></g>
+<path d="M13 350Q90 312 170 340T287 328V402Q287 407 282 407H18Q13 407 13 402Z" fill="#fff6e6"/>
+<g transform="translate(30 66) scale(.8)"><rect x="140" y="325" width="20" height="34" fill="#6d3a1c"/>
+<g fill="#f3cf82"><path d="M150 225Q180 300 222 332Q150 350 78 332Q120 300 150 225Z"/><path d="M150 175Q172 238 206 270Q150 286 94 270Q128 238 150 175Z"/><path d="M150 128Q166 178 190 208Q150 222 110 208Q134 178 150 128Z"/></g>
+<g fill="#d9a94e"><path d="M150 225Q180 300 222 332Q188 341 150 341Z"/><path d="M150 175Q172 238 206 270Q178 278 150 278Z"/><path d="M150 128Q166 178 190 208Q170 215 150 215Z"/></g>
+<g fill="#b3122e"><circle cx="132" cy="200" r="6"/><circle cx="168" cy="252" r="7"/><circle cx="122" cy="262" r="6"/><circle cx="190" cy="322" r="7"/><circle cx="145" cy="312" r="7"/><circle cx="104" cy="325" r="6"/></g>
+<path d="M150 134C128 118 132 100 142 101C147 101 150 107 150 109C150 107 153 101 158 101C168 100 172 118 150 134Z" fill="#fff6e6"/></g>
+<rect x="42" y="361" width="216" height="36" rx="18" fill="#b3122e"/><text x="150" y="385" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="16.5" font-weight="500" fill="#fff">Clique ici mon cœur ❤️</text>
+</svg></span></button>
+</div>
+<style>
+#letter{width:min(100%,640px);background:var(--paper);color:var(--ink);border-radius:10px;padding:clamp(26px,6vw,56px);box-shadow:0 26px 50px #0008;animation:rise .8s ease-out}
+#letter:focus{outline:none}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}}
+h1{margin:0 0 22px;font:400 clamp(38px,10vw,52px)/1.1 "Great Vibes",cursive;color:var(--red)}
+#letter p{margin:0 0 1.1em}
+#letter .end{font-weight:500;color:var(--deep)}
+#close{min-height:46px;padding:8px 22px;border:0;border-radius:23px;background:var(--red);color:#fff}
+#close:focus-visible{outline-color:var(--ink)}
+</style>
+<article id="letter" tabindex="-1" hidden>
+<h1>Joyeux Noël mon amour</h1>
+<p>Ce soir, pendant que tout le monde fête, c'est à toi que je pense. Je ne voulais pas t'envoyer un simple « Joyeux Noël » comme on en envoie à tout le monde, parce que toi, tu n'es pas tout le monde. Alors j'ai pris le temps de t'écrire ce que j'ai dans le cœur.</p>
+<p>D'abord, merci. Merci pour ta douceur, pour ta patience, pour les moments où tu m'écoutes et pour ceux où tu me comprends sans que j'aie besoin de parler. Merci de croire en moi, même les jours où je doute. Tu ne te rends peut-être pas compte de la force que tu me donnes.</p>
+<p>J'aime ton sourire, ta voix, ta façon d'être toi, tout simplement. J'aime nos conversations, nos fous rires, et même nos silences. Quand la journée a été difficile, un seul message de toi suffit à l'alléger. Et quand quelque chose de beau m'arrive, c'est à toi que j'ai envie de le raconter en premier.</p>
+<p>Je sais que je ne suis pas parfait. Il m'arrive d'être fatigué, occupé, ou de ne pas trouver les bons mots. Si je t'ai blessée un jour sans le vouloir, je t'en demande pardon. Sache que même quand je le dis mal, ou que je ne le dis pas assez, tu comptes énormément pour moi.</p>
+<p>Pour ce Noël, je te souhaite la paix dans ton cœur, une bonne santé, et beaucoup de joie auprès de ceux que tu aimes. Que tes efforts soient récompensés, que tes soucis s'éloignent, et que tes rêves, même ceux que tu gardes pour toi, se réalisent un à un. J'espère être là pour applaudir à chaque étape.</p>
+<p>Et pour l'année qui arrive, je nous souhaite encore plus de rires, de complicité et de beaux souvenirs. Je veux continuer à te découvrir, à prendre soin de toi et à t'aimer un peu mieux chaque jour.</p>
+<p>Les cadeaux s'ouvrent et finissent par s'oublier. Toi, tu es celui que je suis heureux de retrouver chaque jour.</p>
+<p class="end">Je t'aime de tout mon cœur. Passe un merveilleux Noël, ma chérie ❤️</p>
+<button id="close">Refermer la carte</button>
+</article>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),scene=$('scene'),letter=$('letter');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calm)$('snow').innerHTML=Array.from({length:36},()=>{const s=3+Math.random()*5,d=8+Math.random()*10;return `<i style="left:${Math.random()*100}%;width:${s}px;height:${s}px;opacity:${.3+Math.random()*.5};animation-duration:${d}s;animation-delay:-${Math.random()*d}s"></i>`}).join('');
+let busy=false;
+$('card').addEventListener('click',()=>{
+  if(busy)return;busy=true;scene.classList.add('open');
+  setTimeout(()=>{scene.hidden=true;letter.hidden=false;scrollTo(0,0);letter.focus({preventScroll:true});busy=false},calm?0:1000);
+});
+$('close').addEventListener('click',()=>{letter.hidden=true;scene.hidden=false;scene.classList.remove('open');scrollTo(0,0);$('card').focus()});
+}
+</script>
+</body>
+</html>
